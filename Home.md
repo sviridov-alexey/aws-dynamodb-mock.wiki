@@ -12,21 +12,21 @@ depedencies {
   dynamoClient.putItem(...)
 ```   
 
-DynamoDB API
-  DDL
-    - Create table
-    - Drop table
-  DML
-    Item
-     - Put
-     - Get
-     - Update
-     - Delete
-    Batch
-     - BatchWriteItem
-    Retrieve Data
-     - Query
-     - Scan
-Tests suite
+# DynamoDB API
+## DDL
+ - Create table
+ - Drop table
+## DML
+### Item
+  - Put
+  - Get
+  - Update
+  - Delete
+### Batch
+  - BatchWriteItem
+### Retrieve Data
+  - Query
+  - Scan
+# Tests suite
   Run same test against our solution and against amazon/dynamodb-local, results should be the same
 

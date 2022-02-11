@@ -13,5 +13,6 @@
 - Add throttling probability
 
 3. Compatibility improvements
+- Support global indexes
 - Run tests against both targets our and aws dynamo mock
 - Server mode (to reuse existing code)

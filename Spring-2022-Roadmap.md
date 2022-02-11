@@ -5,7 +5,7 @@
 - TransactGetItems
 - TransactWriteItems
 - --UpdateTable--
-- UpdateTimeToLive
+- --UpdateTimeToLive--
 
 2. Testability improvements
 - Log executed queries

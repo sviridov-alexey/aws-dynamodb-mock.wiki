@@ -4,7 +4,7 @@
 - ListTables
 - TransactGetItems
 - TransactWriteItems
-- -UpdateTable-
+- --UpdateTable--
 - UpdateTimeToLive
 
 2. Testability improvements

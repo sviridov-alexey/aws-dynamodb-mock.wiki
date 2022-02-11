@@ -10,6 +10,7 @@
 2. Testability improvements
 - Log executed queries
 - Record request for assertions
+- Add throttling probability
 
 3. Compatibility improvements
 - Run tests against both targets our and aws dynamo mock
